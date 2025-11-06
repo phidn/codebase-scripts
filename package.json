@@ -1,0 +1,24 @@
+{
+  "name": "codebase-phidndev",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/phidnhh/codebase-phidndev.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/phidnhh/codebase-phidndev/issues"
+  },
+  "homepage": "https://github.com/phidnhh/codebase-phidndev#readme",
+  "dependencies": {
+    "package-info": "^4.1.4"
+  }
+}
